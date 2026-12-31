@@ -1,2 +1,0 @@
-[console_scripts]
-web-screenshot = web_screenshot.cli:main
