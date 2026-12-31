@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/web_screenshot/__init__.py
+src/web_screenshot/cli.py
+src/web_screenshot/core.py
+src/web_screenshot_toolkit.egg-info/PKG-INFO
+src/web_screenshot_toolkit.egg-info/SOURCES.txt
+src/web_screenshot_toolkit.egg-info/dependency_links.txt
+src/web_screenshot_toolkit.egg-info/entry_points.txt
+src/web_screenshot_toolkit.egg-info/top_level.txt
+tests/test_core.py
